@@ -1,5 +1,8 @@
 # hbar-bridge-relayer
 
+
+[![avm-algo-voi-bridge](https://img.shields.io/badge/avm--algo--voi--bridge-8A2BE2)](https://github.com/chopmob-cloud/avm-algo-voi-bridge) [![avm-algovoi-falcon](https://img.shields.io/badge/avm--algovoi--falcon-8A2BE2)](https://github.com/chopmob-cloud/avm-algovoi-falcon) [![avm-proofpack](https://img.shields.io/badge/avm--proofpack-8A2BE2)](https://github.com/chopmob-cloud/avm-proofpack) [![avm-voi-algo-bridge](https://img.shields.io/badge/avm--voi--algo--bridge-8A2BE2)](https://github.com/chopmob-cloud/avm-voi-algo-bridge) [![avm-wormhole-ntt-relayer](https://img.shields.io/badge/avm--wormhole--ntt--relayer-8A2BE2)](https://github.com/chopmob-cloud/avm-wormhole-ntt-relayer) [![wormhole-ntt-relayer](https://img.shields.io/badge/wormhole--ntt--relayer-8A2BE2)](https://github.com/chopmob-cloud/wormhole-ntt-relayer)
+
 A custom off-chain relayer for a **treasury-model token bridge** between **Algorand** and **Hedera** (HBAR). Runs as two independent systemd services on a Linux server.
 
 Unlike the [Wormhole NTT relayer](https://github.com/chopmob-cloud/wormhole-ntt-relayer), this bridge does not use Wormhole VAAs. Instead, it watches for deposit events emitted by smart contracts on each chain and calls the corresponding release function on the destination chain.
